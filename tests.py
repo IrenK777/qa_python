@@ -32,7 +32,7 @@ class TestBooksCollector:
                                 '@@@!!!$$$',
                                 '451'
                                 ]      
-                                )
+                            )
     def test_add_new_book_add_book_with_valid_name(self, book):
             collector = BooksCollector()
            
@@ -79,7 +79,7 @@ class TestBooksCollector:
                                 ('Четвертое крыло', 'Фантастика'),
                                 ('Убийство на Ниле', 'Детективы')
                             ]
-                                )
+                            )
     def test_get_books_with_specific_genre_get_list_books_by_genre(self, book, genre):
         collector = BooksCollector()
         
@@ -119,7 +119,7 @@ class TestBooksCollector:
                                     '@@@!!!$$$',
                                     '451'
                                     ]      
-                                    )
+                            )
     def test_delete_book_from_favorites_favorites_empty_after_delete_valid_names(self, book):
         collector = BooksCollector()
         
@@ -151,7 +151,7 @@ class TestBooksCollector:
                                     '@@@!!!$$$',
                                     '451'
                                     ]      
-                                    )
+                            )
     def test_get_list_of_favorites_books_returns_book_with_valid_name(self, favourite_book):
         collector = BooksCollector()
         
